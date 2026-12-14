@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article."
+title: "Ambiguity Reduction in Emergency Dispatch: ECU 911 clarifying-question pipeline"
+type: software
+authors:
+  - family-names: "Siguenza"
+    given-names: "Edwin"
+  - family-names: "Orellana"
+    given-names: "Marcos"
+  - family-names: "Zambrano-Martinez"
+    given-names: "Jorge L."
+affiliation: "LIDI, Universidad del Azuay, Cuenca, Ecuador"
+repository-code: "https://github.com/lidi-ua/ecu911-ambiguity-system"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Ambiguity Reduction in Emergency Dispatch"
+  journal: "Journal of the Brazilian Computer Society"
+  year: 2026
+  notes: "Submitted; update with volume/DOI after publication."

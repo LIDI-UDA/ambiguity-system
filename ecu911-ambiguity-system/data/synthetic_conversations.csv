@@ -1,0 +1,47 @@
+codigo,rol,orden,texto,clave,tipo_incidente,info_caso
+S001,O,1,ecu nueve uno uno emergencia digame,roja,Seguridad Ciudadana,direccion=<synthetic>|alertante=<synthetic>
+S001,A,2,alo si buenas es que aqui afuera hay unos tipos medio raros creo que quieren entrar,roja,Seguridad Ciudadana,direccion=<synthetic>|alertante=<synthetic>
+S001,O,3,en que direccion se encuentra,roja,Seguridad Ciudadana,direccion=<synthetic>|alertante=<synthetic>
+S001,A,4,por mi casa no se bien la calle ahorita le averiguo,roja,Seguridad Ciudadana,direccion=<synthetic>|alertante=<synthetic>
+S001,O,5,ya señor indiqueme una referencia,roja,Seguridad Ciudadana,direccion=<synthetic>|alertante=<synthetic>
+S001,A,6,es una cuadra antes de la tienda azul y varios estan con algo en la mano,roja,Seguridad Ciudadana,direccion=<synthetic>|alertante=<synthetic>
+S002,O,1,ecu nueve uno uno digame su emergencia,naranja,Gestion Sanitaria,direccion=<synthetic>|alertante=<synthetic>
+S002,A,2,mi papa esta mal parece que se desmayo recien,naranja,Gestion Sanitaria,direccion=<synthetic>|alertante=<synthetic>
+S002,O,3,cuantos años tiene,naranja,Gestion Sanitaria,direccion=<synthetic>|alertante=<synthetic>
+S002,A,4,tiene como setenta y no se si respira,naranja,Gestion Sanitaria,direccion=<synthetic>|alertante=<synthetic>
+S002,O,5,ya mantenga la calma le enviamos ayuda,naranja,Gestion Sanitaria,direccion=<synthetic>|alertante=<synthetic>
+S002,A,6,por favor rapido esta alla en el cuarto,naranja,Gestion Sanitaria,direccion=<synthetic>|alertante=<synthetic>
+S003,O,1,emergencia digame,roja,Transito y Movilidad,direccion=<synthetic>|alertante=<synthetic>
+S003,A,2,un choque en la avenida principal con un bus y un carro,roja,Transito y Movilidad,direccion=<synthetic>|alertante=<synthetic>
+S003,O,3,hay heridos,roja,Transito y Movilidad,direccion=<synthetic>|alertante=<synthetic>
+S003,A,4,si creo que dos personas estan tiradas ahi,roja,Transito y Movilidad,direccion=<synthetic>|alertante=<synthetic>
+S003,O,5,cual es la interseccion,roja,Transito y Movilidad,direccion=<synthetic>|alertante=<synthetic>
+S003,A,6,frente al parque central cerca del semaforo,roja,Transito y Movilidad,direccion=<synthetic>|alertante=<synthetic>
+S004,O,1,ecu nueve uno uno,naranja,Gestion de Siniestros,direccion=<synthetic>|alertante=<synthetic>
+S004,A,2,hay humo en la casa del vecino y alguien grita,naranja,Gestion de Siniestros,direccion=<synthetic>|alertante=<synthetic>
+S004,O,3,cuantas personas hay dentro,naranja,Gestion de Siniestros,direccion=<synthetic>|alertante=<synthetic>
+S004,A,4,no se mas o menos tres o cuatro,naranja,Gestion de Siniestros,direccion=<synthetic>|alertante=<synthetic>
+S004,O,5,ya estamos enviando bomberos,naranja,Gestion de Siniestros,direccion=<synthetic>|alertante=<synthetic>
+S004,A,6,gracias ya salen,naranja,Gestion de Siniestros,direccion=<synthetic>|alertante=<synthetic>
+S005,O,1,emergencia digame,verde,Servicios Municipales,direccion=<synthetic>|alertante=<synthetic>
+S005,A,2,quiero reportar que un poste esta caido por aca,verde,Servicios Municipales,direccion=<synthetic>|alertante=<synthetic>
+S005,O,3,en que sector,verde,Servicios Municipales,direccion=<synthetic>|alertante=<synthetic>
+S005,A,4,en el barrio del mercado frente a la escuela,verde,Servicios Municipales,direccion=<synthetic>|alertante=<synthetic>
+S005,O,5,ya registrado,verde,Servicios Municipales,direccion=<synthetic>|alertante=<synthetic>
+S006,O,1,ecu nueve uno uno digame,verde,Seguridad Ciudadana,direccion=<synthetic>|alertante=<synthetic>
+S006,A,2,necesito que alguien venga porque ellos estan peleando desde hace rato,verde,Seguridad Ciudadana,direccion=<synthetic>|alertante=<synthetic>
+S006,O,3,donde ocurre,verde,Seguridad Ciudadana,direccion=<synthetic>|alertante=<synthetic>
+S006,A,4,aqui en el edificio del segundo piso,verde,Seguridad Ciudadana,direccion=<synthetic>|alertante=<synthetic>
+S006,O,5,ya enviamos una unidad,verde,Seguridad Ciudadana,direccion=<synthetic>|alertante=<synthetic>
+S006,A,6,gracias,verde,Seguridad Ciudadana,direccion=<synthetic>|alertante=<synthetic>
+S007,O,1,emergencia,roja,Gestion Sanitaria,direccion=<synthetic>|alertante=<synthetic>
+S007,A,2,una señora se cayo y sangra mucho,roja,Gestion Sanitaria,direccion=<synthetic>|alertante=<synthetic>
+S007,O,3,esta consciente,roja,Gestion Sanitaria,direccion=<synthetic>|alertante=<synthetic>
+S007,A,4,creo que si pero no responde bien,roja,Gestion Sanitaria,direccion=<synthetic>|alertante=<synthetic>
+S007,O,5,ya vamos para alla indiqueme la direccion,roja,Gestion Sanitaria,direccion=<synthetic>|alertante=<synthetic>
+S007,A,6,no se la direccion estoy de paso por aqui,roja,Gestion Sanitaria,direccion=<synthetic>|alertante=<synthetic>
+S008,O,1,ecu nueve uno uno,naranja,Transito y Movilidad,direccion=<synthetic>|alertante=<synthetic>
+S008,A,2,un carro se quedo atravesado en la via y esta bloqueando,naranja,Transito y Movilidad,direccion=<synthetic>|alertante=<synthetic>
+S008,O,3,en que via,naranja,Transito y Movilidad,direccion=<synthetic>|alertante=<synthetic>
+S008,A,4,en la autopista antes del puente,naranja,Transito y Movilidad,direccion=<synthetic>|alertante=<synthetic>
+S008,O,5,ya gracias,naranja,Transito y Movilidad,direccion=<synthetic>|alertante=<synthetic>
